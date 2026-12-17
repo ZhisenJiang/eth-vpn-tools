@@ -1,0 +1,18 @@
+# Track only reviewed source, documentation, and repository metadata.
+# Review new files before adding them to this allowlist.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README_zh.md
+!/eth-vpn.command
+!/eth-otp-local.html
+!/ETH_VPN_automation_guide_zh.md
+!/ETH_VPN_automation_guide_zh.html
+!/jsQR-LICENSE.txt
+
+# Keep deliberately added license and notice documents visible to Git.
+!/LICENSE
+!/LICENSE.*
+!/NOTICE
+!/NOTICE.*
